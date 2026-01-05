@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "django-typeid-kit"
+version = "0.1.0"
+description = "Reusable Django TypeID base model + fields"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Travis Benson" }]
+dependencies = [
+  "Django>=5.2",
+  "typeid-python>=0.3.3",
+]
+
+[project.urls]
+Homepage = "https://github.com/rodr1c/django-typeid-kit"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/django_typeid_kit"]
