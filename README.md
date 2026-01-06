@@ -13,7 +13,7 @@ Reusable TypeID utilities for Django models.
 Add the package (e.g. from Git):
 
 ```bash
-uv add git+https://github.com/kreativedev/django-typeid-kit.git
+uv add git+https://github.com/rodr1c/django-typeid-kit.git
 ```
 
 Then add the app to `INSTALLED_APPS`:
